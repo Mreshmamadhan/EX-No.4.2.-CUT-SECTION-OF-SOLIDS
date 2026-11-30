@@ -11,11 +11,11 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-Open new file ,select sketch  
-❖ select the front view  
-❖ Change the units to meter 
-❖ Draw a vertical line (v1) of measure 1.501 
-❖ Draw a horizontal line (h1) of measure 1.366 from bottom point of the vertical line 
+* Open new file ,select sketch  
+<br>❖ select the front view  
+<br>❖ Change the units to meter 
+<br>❖ Draw a vertical line (v1) of measure 1.501 
+<br>❖ Draw a horizontal line (h1) of measure 1.366 from bottom point of the vertical line 
 <img width="717" height="577" alt="Screenshot 2026-11-29 182901" src="https://github.com/user-attachments/assets/a536da89-a524-4c32-920a-c45662a8117d" />
 
 ❖ Draw a another horizontal line (h2) no 2above the first horizontal such that distance between the two line is 0.148 
