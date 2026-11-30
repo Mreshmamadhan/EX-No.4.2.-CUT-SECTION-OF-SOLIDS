@@ -11,35 +11,24 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+Open new file ,select sketch  
+❖ select the front view  
+❖ Change the units to meter 
+❖ Draw a vertical line (v1) of measure 1.501 
+❖ Draw a horizontal line (h1) of measure 1.366 from bottom point of the vertical line 
+❖ Draw a another horizontal line (h2) no 2above the first horizontal such that distance between the two line is 0.148 
+❖ Draw a another vertical line (v2) such that the distance between the two vertical line is 0.123 
+❖ Draw a line that join the vertical line and horizontal line(v2 and h1 ) 
+❖ Delete the second horizontal line (h2) 
+❖ From the top draw a line of measure of 1.986 
+❖ Distance between them is about 0.721 
+❖ Take the top of the 1.986 length line as mid point and draw a two circles of radius 2.261 and 2.113 
+❖ Draw a horizontal line that divide the two circles 
+❖ Trim the circle and extra  lines  
+❖ Click finish sketch  
+❖ Extrude it to 0.1mm
+❖ Then revolve it to 360RESULT
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
-
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
 
