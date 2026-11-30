@@ -34,7 +34,8 @@ Open new file ,select sketch
 <img width="676" height="701" alt="Screenshot 2026-11-26 123300" src="https://github.com/user-attachments/assets/41f7603b-bfc9-4670-885e-3a68833b1b33" />
 
 ❖ Then revolve it to 360
-![Uploading image.png…]()
+<img width="667" height="703" alt="image" src="https://github.com/user-attachments/assets/edb78c19-2b10-4d93-a480-b7279254c966" />
+
 
 
 
