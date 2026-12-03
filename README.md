@@ -8,7 +8,7 @@ To create the solid model from given drawing and section the solid model
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 ## PROCEDURE:
-* Open new file ,select sketch  
+<br>* Open new file ,select sketch  
 <br>❖ select the front view  
 <br>❖ Change the units to meter 
 <br>❖ Draw a vertical line (v1) of measure 1.501 
@@ -21,7 +21,6 @@ To create the solid model from given drawing and section the solid model
 <br>❖ Distance between them is about 0.721 
 <br>❖ Take the top of the 1.986 length line as mid point and draw a two circles of radius 2.261 and 2.113 
 <br>❖ Draw a horizontal line that divide the two circles 
-<img width="610" height="500" alt="Screenshot 2026-11-30 153249" src="https://github.com/user-attachments/assets/a50db366-7126-4722-a7be-a6228afd27e8" />
 <br>❖ Trim the circle and extra  lines  
 <br>❖ Click finish sketch  
 <br>❖ Extrude it to 0.1mm
