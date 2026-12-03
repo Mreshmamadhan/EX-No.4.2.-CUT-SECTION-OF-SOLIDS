@@ -23,10 +23,8 @@ To create the solid model from given drawing and section the solid model
 <br>❖ Draw a horizontal line that divide the two circles 
 <br>❖ Trim the circle and extra  lines  
 <br>❖ Click finish sketch  
-<br>❖ Extrude it to 0.1mm
-<img width="676" height="701" alt="Screenshot 2026-11-26 123300" src="https://github.com/user-attachments/assets/41f7603b-bfc9-4670-885e-3a68833b1b33" />
-❖ Then revolve it to 360
-<img width="667" height="703" alt="image" src="https://github.com/user-attachments/assets/edb78c19-2b10-4d93-a480-b7279254c966" />
+<br>❖ Extrude it to 0.1mm<img width="676" height="701" alt="Screenshot 2026-11-26 123300" src="https://github.com/user-attachments/assets/41f7603b-bfc9-4670-885e-3a68833b1b33" />
+❖ Then revolve it to 360<img width="667" height="703" alt="image" src="https://github.com/user-attachments/assets/edb78c19-2b10-4d93-a480-b7279254c966" />
 ## OUTPUT:<img width="1000" height="710" alt="Screenshot 2026-11-30 123357" src="https://github.com/user-attachments/assets/f0d1ce40-2bdf-4aff-b385-ac28ca178945" />
 <img width="1028" height="735" alt="Screenshot 2026-11-30 123516" src="https://github.com/user-attachments/assets/2044bd45-2fd4-40a4-b589-aef4dff2b551" />
 
