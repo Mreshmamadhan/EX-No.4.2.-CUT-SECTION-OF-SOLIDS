@@ -1,15 +1,12 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
-
+## DATE:30/11/26
 ## AIM: 
 To create the solid model from given drawing and section the solid model
-
 ## REQUIREMENTS: 
 1. Autodesk fusion 360
 2. Windows 10
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
-
 ## PROCEDURE:
 * Open new file ,select sketch  
 <br>❖ select the front view  
@@ -27,7 +24,6 @@ To create the solid model from given drawing and section the solid model
 ❖ Take the top of the 1.986 length line as mid point and draw a two circles of radius 2.261 and 2.113 
 ❖ Draw a horizontal line that divide the two circles 
 <img width="610" height="500" alt="Screenshot 2026-11-30 153249" src="https://github.com/user-attachments/assets/a50db366-7126-4722-a7be-a6228afd27e8" />
-
 ❖ Trim the circle and extra  lines  
 ❖ Click finish sketch  
 ❖ Extrude it to 0.1mm
@@ -35,12 +31,8 @@ To create the solid model from given drawing and section the solid model
 
 ❖ Then revolve it to 360
 <img width="667" height="703" alt="image" src="https://github.com/user-attachments/assets/edb78c19-2b10-4d93-a480-b7279254c966" />
-
-
-
-
-## OUTPUT:
-
+## OUTPUT:<img width="1000" height="710" alt="Screenshot 2026-11-30 123357" src="https://github.com/user-attachments/assets/f0d1ce40-2bdf-4aff-b385-ac28ca178945" />
+<img width="1028" height="735" alt="Screenshot 2026-11-30 123516" src="https://github.com/user-attachments/assets/2044bd45-2fd4-40a4-b589-aef4dff2b551" />
 
 ## RESULT:
 Thus, the cut section for solid model is created.
